@@ -1,0 +1,5 @@
+{
+  "name": "Clash Royale Card Counter",
+  "description": "Select a Clash Royale card and get an AI-powered suggestion for the best counter card and a strategy to defeat it.",
+  "requestFramePermissions": []
+}
